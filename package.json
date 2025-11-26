@@ -1,0 +1,17 @@
+{
+  "name": "video-transcoder",
+  "version": "1.0.0",
+  "description": "use ffmpeg convert video type",
+  "main": "index.sh",
+  "scripts": {
+    "convert": "sh index.sh"
+  },
+  "keywords": [
+    "ffmpeg",
+    "video",
+    "transcoder"
+  ],
+  "author": "vsirrr",
+  "license": "Apache-2.0",
+  "type": "module"
+}
